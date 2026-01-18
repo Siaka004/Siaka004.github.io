@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Paiement – E-book Armoires Électriques</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+}
+.container {
+    max-width: 800px;
+    background: white;
+    margin: auto;
+    padding: 30px;
+}
+h1, h2 {
+    color: #0a3d62;
+}
+.box {
+    background: #eef6ff;
+    padding: 20px;
+    border-left: 5px solid #1e90ff;
+    margin: 20px 0;
+}
+.pay {
+    background: #fff3e0;
+    padding: 20px;
+    border-left: 5px solid #ff9f1a;
+}
+.btn {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.footer {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📘 Paiement – Guide Professionnel des Armoires Électriques</h1>
+<p>
+Merci pour ton intérêt 🙏  
+Tu es à un pas de devenir **un technicien professionnel capable de réaliser des armoires électriques propres et vendables**.
+</p>
+
+<div class="box">
+<h2>✅ Ce que tu reçois</h2>
+<ul>
+<li>E-book PDF professionnel</li>
+<li>Guide adapté aux réalités africaines</li>
+<li>Méthode de câblage pas à pas</li>
+<li>Accompagnement personnel</li>
+</ul>
+</div>
+
+<div class="pay">
+<h2>💰 Paiement Mobile Money</h2>
+
+<p><strong>Prix :</strong> XX 000 FCFA</p>
+
+<p><strong>Options de paiement :</strong></p>
+<ul>
+<li>📱 Orange Money : <strong>+XXX XX XX XX XX</strong></li>
+<li>📱 MTN Mobile Money : <strong>+XXX XX XX XX XX</strong></li>
+<li>📱 Moov Money : <strong>+XXX XX XX XX XX</strong></li>
+<li>📱 Wave : <strong>+XXX XX XX XX XX</strong></li>
+</ul>
+
+<p>
+📝 <strong>Motif du paiement :</strong>  
+EBOOK ARMOIRES ÉLECTRIQUES
+</p>
+
+<p>
+Après le paiement :
+</p>
+<ol>
+<li>Fais une capture d’écran (preuve)</li>
+<li>Clique sur le bouton WhatsApp ci-dessous</li>
+<li>Envoie la preuve</li>
+<li>Tu reçois l’e-book immédiatement</li>
+</ol>
+
+<a class="btn" href="https://wa.me/XXXXXXXXXX?text=Bonjour%2C%20j'ai%20effectu%C3%A9%20le%20paiement%20pour%20l'e-book.%20Voici%20la%20preuve.">
+📲 ENVOYER LA PREUVE SUR WHATSAPP
+</a>
+
+</div>
+
+<div class="box">
+<h2>🤝 Accompagnement inclus</h2>
+<p>
+Je ne te laisse pas seul.  
+Je serai ton ingénieur, tu seras mon technicien.
+Quand tu décroches un contrat, nous travaillons ensemble du début jusqu’à la réalisation finale.
+</p>
+</div>
+
+<div class="footer">
+<p>© 2025 – Guide Professionnel Armoires Électriques</p>
+</div>
+
+</div>
+
+</body>
+</html>
